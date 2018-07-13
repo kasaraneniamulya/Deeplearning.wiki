@@ -1,0 +1,2 @@
+                                                          ICP-4
+By changing the parameters like learning rate, optimizers and no of steps minimum loss is calculated and the observations are stored in excel sheet 
