@@ -25,3 +25,4 @@ Adam optimizers performs better than other optimizers in terms of accuracy
 
 **Tensor Flow Graph for Fashion dataset:**
 
+![](https://github.com/kasaraneniamulya/Deeplearning/blob/master/DeepLearning_Lesson6/documentation/Screenshot%20(135).png)
