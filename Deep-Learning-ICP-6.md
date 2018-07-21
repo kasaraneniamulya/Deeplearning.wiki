@@ -28,3 +28,4 @@ Adam optimizers performs better than other optimizers in terms of accuracy
 ![](https://github.com/kasaraneniamulya/Deeplearning/blob/master/DeepLearning_Lesson6/documentation/Screenshot%20(135).png)
 
 **Cross entropy:**
+![](https://github.com/kasaraneniamulya/Deeplearning/blob/master/DeepLearning_Lesson6/documentation/Screenshot%20(136).png)
