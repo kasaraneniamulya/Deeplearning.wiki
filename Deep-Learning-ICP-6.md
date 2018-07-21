@@ -19,3 +19,5 @@ Adam optimizers performs better than other optimizers in terms of accuracy
 
 **Common observation from both the dataset:**
  Filter size 32,64,1024 gives more accuracy than the filter size 16,36,128 for Adagrad and GradientDescent Optimizers
+
+![](https://github.com/kasaraneniamulya/Deeplearning/blob/master/DeepLearning_Lesson6/documentation/icp6.JPG)
