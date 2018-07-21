@@ -7,5 +7,12 @@ Amulya Kasaraneni, Class Id:10
 
 Step1:
 Calculated accuracy for MNIST dataset with three different optimizers by changing filter size and final value
+
 **Observations:**
 Adam Optimizer has greater accuracy when compared to Adagrad and GradientDescent Optimizers
+
+Step2:
+Calculated accuracy for Zalando fashion dataset with three different optimizers by changing filter size and final value
+
+**Observations:**
+Adam optimizers performs better than other optimizers in terms of accuracy
